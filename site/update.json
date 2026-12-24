@@ -1,6 +1,6 @@
 {
-  "version": "1.2.2",
-  "build": 110,
-  "dmg_url": "https://memories-stack.github.io/zflow/downloads/ZFlow-v1.2.2-macOS.dmg",
-  "notes": "Fix AI Smart Color overriding Nikon Flat/SDR clips to N-Log (respect MakerNote & selected Input Profile)"
+  "version": "1.2.3",
+  "build": 111,
+  "dmg_url": "https://memories-stack.github.io/zflow/downloads/ZFlow-v1.2.3-macOS.dmg",
+  "notes": "Fix Nikon SDR Picture Controls (Portrait/Standard/Neutral/Vivid) misdetected as Flat"
 }
