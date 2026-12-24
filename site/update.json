@@ -1,6 +1,6 @@
 {
-  "version": "1.2.4",
-  "build": 112,
-  "dmg_url": "https://memories-stack.github.io/zflow/downloads/ZFlow-v1.2.4-macOS.dmg",
-  "notes": "Fix Rotate 90° auto aspect swap in Preview & Export"
+  "version": "1.2.5",
+  "build": 113,
+  "dmg_url": "https://memories-stack.github.io/zflow/downloads/ZFlow-v1.2.5-macOS.dmg",
+  "notes": "Add Horizontal Flip / Mirror button (Preview + 10-bit Metal Export + Sync All)"
 }
