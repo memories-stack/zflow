@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0-beta.1",
+  "version": "1.0.0",
   "build": 100,
-  "dmg_url": "https://memories-stack.github.io/zflow/downloads/ZFlow-v1.0.0-beta.1-macOS.dmg",
-  "notes": "ZFlow v1.0.0-beta.1 — 10-bit Nikon Metal GPU Slow-Motion (5x 24p / 4x 30p / 2x 60p / 4x 60p Optical Flow), Color Grading (Wheels, ColorSlice, 3D LUTs), and 3,000+ Clip Virtual Queue."
+  "dmg_url": "https://memories-stack.github.io/zflow/downloads/ZFlow-v1.0.0-macOS.dmg",
+  "notes": "ZFlow v1.0.0 — 10-bit Nikon Metal GPU Slow-Motion (5x 24p / 4x 30p / 2x 60p / 4x 60p Optical Flow), Color Grading (Wheels, ColorSlice, 3D LUTs), and 3,000+ Clip Virtual Queue."
 }
