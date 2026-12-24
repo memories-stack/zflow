@@ -1,6 +1,6 @@
 {
-  "version": "1.0.4",
-  "build": 105,
-  "dmg_url": "https://memories-stack.github.io/zflow/downloads/ZFlow-v1.0.4-macOS.dmg",
-  "notes": "Add per-section Sync All buttons (Color, Noise Reduction, Framing)"
+  "version": "1.0.5",
+  "build": 106,
+  "dmg_url": "https://memories-stack.github.io/zflow/downloads/ZFlow-v1.0.5-macOS.dmg",
+  "notes": "Clean up AI Smart Color bar (remove AI All Queue button)"
 }
