@@ -1,6 +1,6 @@
 {
-  "version": "1.0.1",
-  "build": 101,
-  "dmg_url": "https://memories-stack.github.io/zflow/downloads/ZFlow-v1.0.1-macOS.dmg",
-  "notes": "Fix Nikon N-Log v1.0 EOTF curve & BT.2020->Rec.709 color accuracy"
+  "version": "1.0.2",
+  "build": 102,
+  "dmg_url": "https://memories-stack.github.io/zflow/downloads/ZFlow-v1.0.2-macOS.dmg",
+  "notes": "Add Apple Neural Engine AI Smart Color & Auto ISO Denoise (Single & Batch)"
 }
