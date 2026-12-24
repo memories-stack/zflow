@@ -1,6 +1,6 @@
 {
-  "version": "1.2.3",
-  "build": 111,
-  "dmg_url": "https://memories-stack.github.io/zflow/downloads/ZFlow-v1.2.3-macOS.dmg",
-  "notes": "Fix Nikon SDR Picture Controls (Portrait/Standard/Neutral/Vivid) misdetected as Flat"
+  "version": "1.2.4",
+  "build": 112,
+  "dmg_url": "https://memories-stack.github.io/zflow/downloads/ZFlow-v1.2.4-macOS.dmg",
+  "notes": "Fix Rotate 90° auto aspect swap in Preview & Export"
 }
