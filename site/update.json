@@ -1,6 +1,6 @@
 {
-  "version": "1.0.3",
-  "build": 104,
-  "dmg_url": "https://memories-stack.github.io/zflow/downloads/ZFlow-v1.0.3-macOS.dmg",
-  "notes": "Auto Nikon Input Profile (N-Log/Flat/HLG/SDR), AI Smart Color, and Dedicated Noise Reduction"
+  "version": "1.0.4",
+  "build": 105,
+  "dmg_url": "https://memories-stack.github.io/zflow/downloads/ZFlow-v1.0.4-macOS.dmg",
+  "notes": "Add per-section Sync All buttons (Color, Noise Reduction, Framing)"
 }
