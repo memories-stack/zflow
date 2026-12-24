@@ -1,6 +1,6 @@
 {
-  "version": "1.2.1",
-  "build": 109,
-  "dmg_url": "https://memories-stack.github.io/zflow/downloads/ZFlow-v1.2.1-macOS.dmg",
-  "notes": "Complete Curves panel: Link Y/R/G/B gain sliders (0-100) + Soft Clip (Low/High/L.S./H.S.) 1:1 WebGL2 & Metal 10-bit"
+  "version": "1.2.2",
+  "build": 110,
+  "dmg_url": "https://memories-stack.github.io/zflow/downloads/ZFlow-v1.2.2-macOS.dmg",
+  "notes": "Fix AI Smart Color overriding Nikon Flat/SDR clips to N-Log (respect MakerNote & selected Input Profile)"
 }
