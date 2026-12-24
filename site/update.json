@@ -1,6 +1,6 @@
 {
-  "version": "1.0.2",
-  "build": 102,
-  "dmg_url": "https://memories-stack.github.io/zflow/downloads/ZFlow-v1.0.2-macOS.dmg",
-  "notes": "Add Apple Neural Engine AI Smart Color & Auto ISO Denoise (Single & Batch)"
+  "version": "1.0.3",
+  "build": 104,
+  "dmg_url": "https://memories-stack.github.io/zflow/downloads/ZFlow-v1.0.3-macOS.dmg",
+  "notes": "Auto Nikon Input Profile (N-Log/Flat/HLG/SDR), AI Smart Color, and Dedicated Noise Reduction"
 }
