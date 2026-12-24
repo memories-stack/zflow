@@ -1,6 +1,6 @@
 {
-  "version": "1.2.0",
-  "build": 108,
-  "dmg_url": "https://memories-stack.github.io/zflow/downloads/ZFlow-v1.2.0-macOS.dmg",
-  "notes": "Add Custom Curves (Y/R/G/B), PNG Watermark, Slow Audio, Pro Shortcuts, Auto-Save Session, and remove Test Render button"
+  "version": "1.2.1",
+  "build": 109,
+  "dmg_url": "https://memories-stack.github.io/zflow/downloads/ZFlow-v1.2.1-macOS.dmg",
+  "notes": "Complete Curves panel: Link Y/R/G/B gain sliders (0-100) + Soft Clip (Low/High/L.S./H.S.) 1:1 WebGL2 & Metal 10-bit"
 }
