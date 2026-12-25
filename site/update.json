@@ -1,6 +1,6 @@
 {
-  "version": "1.3.8",
-  "build": 122,
+  "version": "1.4.0",
+  "build": 123,
   "dmg_url": "https://memories-stack.github.io/zflow/downloads/ZFlow-Installer.dmg",
-  "notes": "Fix Reset buttons (works with/without clip loaded, syncs duplicate Black/Sharpness sliders, Pivot displays 0.00 centered)"
+  "notes": "Add Trackpad Pinch & Percentage Monitor Zoom (Fit/100%-400% + Drag/2-Finger Pan) & exact Premiere decimal formatting"
 }
