@@ -1,6 +1,6 @@
 {
-  "version": "1.3.7",
-  "build": 121,
+  "version": "1.3.8",
+  "build": 122,
   "dmg_url": "https://memories-stack.github.io/zflow/downloads/ZFlow-Installer.dmg",
-  "notes": "Add Premiere-style Detail section (Texture + Sharpness), Black in Luminance, and curved Reset icons per group"
+  "notes": "Fix Reset buttons (works with/without clip loaded, syncs duplicate Black/Sharpness sliders, Pivot displays 0.00 centered)"
 }
