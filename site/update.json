@@ -1,6 +1,6 @@
 {
-  "version": "1.4.1",
-  "build": 124,
+  "version": "1.4.2",
+  "build": 125,
   "dmg_url": "https://memories-stack.github.io/zflow/downloads/ZFlow-Installer.dmg",
-  "notes": "Add Premiere-style 0.01 fine scrubbing & click-to-type exact numeric input on blue values"
+  "notes": "Fix Pivot exact 0.00 center step & ensure every Reset button snaps all sliders, wheels, and numbers back cleanly"
 }
