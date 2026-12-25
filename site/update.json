@@ -1,6 +1,6 @@
 {
-  "version": "1.3.4",
-  "build": 118,
+  "version": "1.3.5",
+  "build": 119,
   "dmg_url": "https://memories-stack.github.io/zflow/downloads/ZFlow-Installer.dmg",
-  "notes": "Add Reset All Settings button & full per-clip Reset to clean camera defaults"
+  "notes": "Add Reset Wheels, Reset Tone & Reset Color Group buttons inside Color Grading"
 }
