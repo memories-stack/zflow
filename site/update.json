@@ -1,6 +1,6 @@
 {
-  "version": "1.3.3",
-  "build": 117,
+  "version": "1.3.4",
+  "build": 118,
   "dmg_url": "https://memories-stack.github.io/zflow/downloads/ZFlow-Installer.dmg",
-  "notes": "Add Export File Size / Bitrate selector (10M Small / 18M Balanced Default / 35M Master)"
+  "notes": "Add Reset All Settings button & full per-clip Reset to clean camera defaults"
 }
