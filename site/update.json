@@ -1,6 +1,6 @@
 {
-  "version": "1.4.2",
-  "build": 125,
+  "version": "1.4.3",
+  "build": 126,
   "dmg_url": "https://memories-stack.github.io/zflow/downloads/ZFlow-Installer.dmg",
-  "notes": "Fix Pivot exact 0.00 center step & ensure every Reset button snaps all sliders, wheels, and numbers back cleanly"
+  "notes": "Upgrade Monitor Zoom to render full native 1080p/Retina WebGL2 pixels dynamically when zoomed in"
 }
