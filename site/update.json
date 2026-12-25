@@ -1,6 +1,6 @@
 {
-  "version": "1.2.5",
-  "build": 113,
-  "dmg_url": "https://memories-stack.github.io/zflow/downloads/ZFlow-v1.2.5-macOS.dmg",
-  "notes": "Add Horizontal Flip / Mirror button (Preview + 10-bit Metal Export + Sync All)"
+  "version": "1.3.0",
+  "build": 114,
+  "dmg_url": "https://memories-stack.github.io/zflow/downloads/ZFlow-v1.3.0-macOS.dmg",
+  "notes": "Bundle 17 Camera-Brand 3D LUTs inside ZFlow.app (Nikon, Sony, Canon, Fujifilm, RED, Leica, ARRI, Lumix, Kodak)"
 }
