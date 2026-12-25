@@ -1,6 +1,6 @@
 {
-  "version": "1.3.2",
-  "build": 116,
+  "version": "1.3.3",
+  "build": 117,
   "dmg_url": "https://memories-stack.github.io/zflow/downloads/ZFlow-Installer.dmg",
-  "notes": "Use SnapPro/Iris permanent download format (ZFlow-Installer.dmg + ZFlow-Mac.zip)"
+  "notes": "Add Export File Size / Bitrate selector (10M Small / 18M Balanced Default / 35M Master)"
 }
