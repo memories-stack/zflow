@@ -1,6 +1,6 @@
 {
-  "version": "1.3.0",
-  "build": 114,
-  "dmg_url": "https://memories-stack.github.io/zflow/downloads/ZFlow-v1.3.0-macOS.dmg",
-  "notes": "Bundle 17 Camera-Brand 3D LUTs inside ZFlow.app (Nikon, Sony, Canon, Fujifilm, RED, Leica, ARRI, Lumix, Kodak)"
+  "version": "1.3.1",
+  "build": 115,
+  "dmg_url": "https://memories-stack.github.io/zflow/downloads/ZFlow-v1.3.1-macOS.dmg",
+  "notes": "Universal macOS Binary (Apple Silicon M1-M4 + Intel) & 1-Line Gatekeeper-Free Installer (install.sh)"
 }

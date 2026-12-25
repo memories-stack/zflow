@@ -4,7 +4,7 @@ Native Apple Silicon macOS studio application for **Nikon Z / ZR** 10-bit H.265 
 
 ## Download
 - **Landing Page:** https://memories-stack.github.io/zflow/
-- **Direct macOS Installer:** https://memories-stack.github.io/zflow/downloads/ZFlow-v1.3.0-macOS.dmg
+- **Direct macOS Installer:** https://memories-stack.github.io/zflow/downloads/ZFlow-v1.3.1-macOS.dmg
 
 ## Key Highlights
 - **True 1:1 Frame Conform:** Zero-stutter `5x · 24p`, `4x · 30p`, `2x · 60p`, `4x · 60p` (Native 1:1 on `239.76p` + Apple Vision Optical Flow on `119.88p`), and smooth `Speed Ramp`.
