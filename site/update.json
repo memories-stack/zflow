@@ -1,6 +1,6 @@
 {
-  "version": "1.4.0",
-  "build": 123,
+  "version": "1.4.1",
+  "build": 124,
   "dmg_url": "https://memories-stack.github.io/zflow/downloads/ZFlow-Installer.dmg",
-  "notes": "Add Trackpad Pinch & Percentage Monitor Zoom (Fit/100%-400% + Drag/2-Finger Pan) & exact Premiere decimal formatting"
+  "notes": "Add Premiere-style 0.01 fine scrubbing & click-to-type exact numeric input on blue values"
 }
